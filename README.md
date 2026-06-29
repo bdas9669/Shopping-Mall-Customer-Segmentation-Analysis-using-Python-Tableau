@@ -1,3 +1,6 @@
+Shopping Mall Customer Segmentation Analysis using Python & Tableau
+
+
 Project Overview
 
 This project analyzes shopping mall customer data to identify customer segments based on annual income and spending behavior. Using Python for data analysis and K-Means Clustering for segmentation, an interactive Tableau dashboard was developed to help businesses understand customer purchasing patterns and support data-driven marketing decisions.
